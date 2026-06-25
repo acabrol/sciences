@@ -1,0 +1,58 @@
+# Parcours de cours pour apprendre la relativité restreinte
+
+> Objectif : construire progressivement les bases nécessaires pour comprendre la **relativité restreinte**, depuis les notions de collège jusqu’au niveau licence/master.
+
+> Dossier de cours détaillés : [relativite_restreinte/README.md](relativite_restreinte/README.md)
+
+## Table des cours
+
+| Niveau | Titre de la notion | Description succincte | Cours textuel | Vidéo explicative |
+|---|---|---|---|---|
+| Collège | Grandeurs, unités et conversions | Maîtriser les unités de longueur, durée, vitesse, ainsi que les conversions simples. Indispensable pour manipuler $c$, les vitesses et les durées. | [Khan Academy — Unités de mesure](https://fr.khanacademy.org/math/cc-fifth-grade-math/imp-measurement-and-data-3) | [Yvan Monka — Conversions d’unités](https://www.youtube.com/@YMONKA) |
+| Collège | Proportionnalité | Comprendre les relations du type distance = vitesse × temps. Base utile pour les raisonnements sur la lumière et les référentiels. | [Maths-et-tiques — Proportionnalité](https://maths-et-tiques.fr/) | [Yvan Monka — Proportionnalité](https://www.youtube.com/@YMONKA) |
+| Collège | Repérage dans le plan | Savoir lire et utiliser des axes, coordonnées, graphiques, distances et déplacements. | [Khan Academy — Coordonnées](https://fr.khanacademy.org/math/basic-geo/basic-geo-coord-plane) | [Yvan Monka — Repérage dans le plan](https://www.youtube.com/@YMONKA) |
+| Collège / Lycée | Fonctions et graphiques | Comprendre une fonction comme relation entre grandeurs : position en fonction du temps, vitesse en fonction du temps, etc. | [Khan Academy — Fonctions](https://fr.khanacademy.org/math/algebra-home/alg-functions) | [Yvan Monka — Fonctions](https://www.youtube.com/@YMONKA) |
+| Lycée | Vecteurs | Manipuler les vecteurs, coordonnées, normes, additions vectorielles. Utile pour la vitesse, l’impulsion et l’espace-temps. | [BibMath — Vecteurs](https://www.bibmath.net/ressources/index.php?action=affiche&quoi=bde/algebrelineaire/vecteurs.html) | [Yvan Monka — Vecteurs](https://www.youtube.com/@YMONKA) |
+| Lycée | Trigonométrie | Comprendre sinus, cosinus, tangente, angles et projections. Utile pour la géométrie, les ondes et certains diagrammes. | [Khan Academy — Trigonométrie](https://fr.khanacademy.org/math/trigonometry) | [Yvan Monka — Trigonométrie](https://www.youtube.com/@YMONKA) |
+| Lycée | Dérivées et variations | Comprendre la dérivée comme taux de variation instantané. Indispensable pour passer de la position à la vitesse puis à l’accélération. | [Khan Academy — Dérivées](https://fr.khanacademy.org/math/differential-calculus) | [Yvan Monka — Dérivation](https://www.youtube.com/@YMONKA) |
+| Lycée | Mécanique classique : mouvement | Position, vitesse, accélération, trajectoire, référentiel, principe d’inertie. C’est le cadre à dépasser pour comprendre Einstein. | [Khan Academy — Physique : mouvement](https://fr.khanacademy.org/science/physics/one-dimensional-motion) | [Physique chimie lycée — Mouvement et référentiels](https://www.youtube.com/results?search_query=mouvement+r%C3%A9f%C3%A9rentiel+physique+lyc%C3%A9e) |
+| Lycée | Référentiels galiléens | Comprendre qu’un mouvement dépend du référentiel choisi. Base directe du principe de relativité. | [CultureSciences Physique — Référentiels](https://culturesciencesphysique.ens-lyon.fr/) | [CEA — Relativité générale et restreinte, Roland Lehoucq](https://www.cea.fr/multimedia/Pages/videos/culture-scientifique/physique-chimie/relativite-generale-et-restreinte.aspx) |
+| Lycée | Ondes et lumière | Comprendre fréquence, longueur d’onde, vitesse de propagation et nature ondulatoire de la lumière. | [Khan Academy — Ondes](https://fr.khanacademy.org/science/physics/mechanical-waves-and-sound) | [Science Étonnante — Relativité restreinte](https://www.youtube.com/@ScienceEtonnante/search?query=relativit%C3%A9) |
+| Terminale | Temps et relativité restreinte | Première approche : temps propre, dilatation des durées, vitesse de la lumière, caractère relatif du temps. | [Cours lycée — La relativité restreinte](https://www.prof-tc.fr/Lycee/file/Terminale%20S/Specifique/08%20-%20Temps%20et%20relativite%20restreinte/Cours%20-%20TP%20-%20Exercices/Cours%20-%20La%20relativit%C3%A9%20restreinte.pdf) | [Relativité du temps, transformation de Lorentz, durée propre](https://www.youtube.com/watch?v=Uuyc8O21eUA) |
+| Bac+1 | Calcul différentiel et intégral | Dérivées, intégrales, équations différentielles simples. Utile pour la dynamique et les trajectoires. | [Exo7 — Analyse](https://exo7.emath.fr/cours/livre-analyse-1.pdf) | [Exo7 — Analyse, vidéos](https://www.youtube.com/@Exo7Math) |
+| Bac+1 | Algèbre linéaire | Vecteurs, bases, matrices, applications linéaires, produit scalaire. Prépare les transformations de Lorentz. | [Exo7 — Algèbre linéaire](https://exo7.emath.fr/cours/livre-algebre-1.pdf) | [3Blue1Brown — Essence of Linear Algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDNPOjrT6KVlfJuKtYTftqH6) |
+| Bac+1 | Nombres complexes | Comprendre $i$, module, argument, exponentielle complexe. Utile surtout pour les ondes et l’électromagnétisme. | [Exo7 — Nombres complexes](https://exo7.emath.fr/cours/ch_complexes.pdf) | [Exo7 — Nombres complexes](https://www.youtube.com/@Exo7Math/search?query=nombres%20complexes) |
+| Bac+1 / Bac+2 | Mécanique newtonienne | Lois de Newton, énergie, quantité de mouvement, référentiels inertiels, conservation. Base de comparaison avec la mécanique relativiste. | [Cours ENS — Mécanique](https://www.phys.ens.fr/~ebrunet/M%C3%A9caRelat2025.pdf) | [Khan Academy — Mécanique classique](https://fr.khanacademy.org/science/physics) |
+| Bac+2 | Électromagnétisme classique | Champs électrique et magnétique, équations de Maxwell, ondes électromagnétiques. Historiquement et conceptuellement central pour la relativité. | [Feynman Lectures — Électromagnétisme](https://www.feynmanlectures.caltech.edu/II_toc.html) | [Khan Academy — Électricité et magnétisme](https://fr.khanacademy.org/science/physics/electric-charge-electric-force-and-voltage) |
+| Bac+2 / Bac+3 | Principe de relativité et expérience de Michelson-Morley | Comprendre pourquoi l’éther luminifère pose problème et pourquoi la vitesse de la lumière devient centrale. | [Wikiversité — Relativité restreinte](https://fr.wikiversity.org/wiki/Relativit%C3%A9_restreinte) | [Science Étonnante — Relativité restreinte](https://www.youtube.com/@ScienceEtonnante/search?query=relativit%C3%A9%20restreinte) |
+| Bac+2 / Bac+3 | Transformations de Galilée et de Lorentz | Comparer la cinématique classique avec la cinématique relativiste. Comprendre le facteur de Lorentz $\gamma$. | [Wikiversité — Démonstration de la transformation de Lorentz](https://fr.wikiversity.org/wiki/Relativit%C3%A9_restreinte/D%C3%A9monstration_de_la_transformation_de_Lorentz) | [Université Grenoble Alpes — Relativité restreinte, cours 2](https://videos.univ-grenoble-alpes.fr/video/4736-cours-2/) |
+| Bac+2 / Bac+3 | Dilatation du temps et contraction des longueurs | Étudier les deux effets les plus connus de la relativité restreinte, avec leur interprétation physique. | [Cours PDF — Introduction à la relativité restreinte, Grenoble](https://www-fourier.ujf-grenoble.fr/~faure/enseignement/relativite/cours.pdf) | [Université Grenoble Alpes — Relativité restreinte, cours 1](https://videos.univ-grenoble-alpes.fr/video/4737-relativite-restreinte-cours-1/) |
+| Bac+3 | Diagrammes d’espace-temps | Lire les diagrammes de Minkowski : événements, lignes d’univers, cônes de lumière, causalité. | [Wikiversité — Relativité restreinte](https://fr.wikiversity.org/wiki/Relativit%C3%A9_restreinte) | [Khan Academy — Special relativity](https://www.khanacademy.org/science/cosmology-and-astronomy/universe-scale-topic/xcdef9704%3Aspecial-relativity) |
+| Bac+3 | Espace-temps de Minkowski | Comprendre l’intervalle d’espace-temps, la métrique de Minkowski et l’invariance relativiste. | [Notes Paris-Saclay — Relativité restreinte](https://www.lptms.universite-paris-saclay.fr/nicolas_pavloff/files/2017/02/cours_relat.pdf) | [Relativité restreinte, séance 1 — Étienne Parizot](https://www.youtube.com/watch?v=UUdRIbidJRM) |
+| Bac+3 | Quadrivecteurs | Position, vitesse, impulsion et énergie sous forme de quadrivecteurs. Langage naturel de la relativité. | [LAPTh — Relativité restreinte](https://lapth.cnrs.fr/~salati/cours_TD_phys_601_pc.pdf) | [Khan Academy — Lorentz transformations](https://www.khanacademy.org/science/cosmology-and-astronomy/universe-scale-topic/xcdef9704%3Aspecial-relativity) |
+| Bac+3 / Master 1 | Dynamique relativiste | Énergie relativiste, impulsion relativiste, masse au repos, relation $E^2 = p^2c^2 + m^2c^4$. | [Paris-Saclay — Notes de cours de relativité restreinte](https://www.lptms.universite-paris-saclay.fr/nicolas_pavloff/files/2017/02/cours_relat.pdf) | [CEA — Relativité générale et restreinte, Roland Lehoucq](https://www.cea.fr/multimedia/Pages/videos/culture-scientifique/physique-chimie/relativite-generale-et-restreinte.aspx) |
+| Master 1 | Formulation covariante de l’électromagnétisme | Réécrire Maxwell avec tenseurs, potentiel quadrivecteur, champ électromagnétique et invariance de Lorentz. | [Feynman Lectures — Relativité et électromagnétisme](https://www.feynmanlectures.caltech.edu/II_13.html) | [Cours vidéo — Relativité restreinte et électromagnétisme](https://www.youtube.com/results?search_query=relativit%C3%A9+restreinte+%C3%A9lectromagn%C3%A9tisme+tenseur) |
+| Master 1 | Calcul tensoriel élémentaire | Indices, conventions d’Einstein, tenseurs, changement de base, métrique. Prépare la relativité générale. | [Éric Gourgoulhon — Relativité générale, introduction mathématique](https://people-lux.obspm.fr/gourgoulhon/fr/master/relatM2.pdf) | [Cours tenseurs pour relativité](https://www.youtube.com/results?search_query=tenseurs+relativit%C3%A9+g%C3%A9n%C3%A9rale+cours) |
+| Master 1 / Master 2 | Relativité restreinte avancée | Groupe de Lorentz, symétries, invariants, action relativiste, lien avec la théorie des champs. | [ENS — Mécanique et relativité restreinte](https://www.phys.ens.fr/~ebrunet/M%C3%A9caRelat2025.pdf) | [Relativité restreinte, cours universitaire — Étienne Parizot](https://www.youtube.com/watch?v=UUdRIbidJRM) |
+| Approfondissement | Pont vers la relativité générale | Comprendre pourquoi la relativité restreinte est locale en relativité générale : espace-temps courbe, métrique, géodésiques. | [Éric Gourgoulhon — Relativité générale](https://people-lux.obspm.fr/gourgoulhon/fr/master/relatM2.pdf) | [CEA — Relativité générale et restreinte](https://www.cea.fr/multimedia/Pages/videos/culture-scientifique/physique-chimie/relativite-generale-et-restreinte.aspx) |
+
+## Ordre recommandé
+
+Je conseille de suivre cet ordre :
+
+1. **Collège** : unités, proportionnalité, repérage, fonctions.
+2. **Lycée** : vecteurs, dérivées, mécanique classique, ondes, référentiels.
+3. **Terminale** : temps propre, dilatation des durées, vitesse de la lumière.
+4. **Bac+1** : analyse, algèbre linéaire, nombres complexes.
+5. **Bac+1/Bac+2** : mécanique newtonienne et électromagnétisme.
+6. **Bac+2/Bac+3** : transformations de Galilée et de Lorentz, effets relativistes.
+7. **Bac+3** : espace-temps de Minkowski, quadrivecteurs, causalité.
+8. **Master 1** : dynamique relativiste, formulation covariante de l’électromagnétisme, tenseurs.
+9. **Après** : groupe de Lorentz, théorie classique des champs, relativité générale.
+
+## Fil directeur
+
+Le chemin conceptuel principal est :
+
+```text
+unités → fonctions → vecteurs → mécanique classique → ondes lumineuses → référentiels → Lorentz → espace-temps de Minkowski → quadrivecteurs → dynamique relativiste

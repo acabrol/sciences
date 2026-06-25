@@ -1,0 +1,45 @@
+# Dossier de cours — mécanique quantique
+
+> Source : [mecanique_quantique.md](../mecanique_quantique.md)
+> Objectif : construire progressivement les bases nécessaires pour comprendre la **mécanique quantique**, depuis les notions de collège jusqu’au niveau licence/master/recherche.
+
+Ce dossier contient un fichier Markdown par notion du parcours. Chaque fichier reprend le niveau, les ressources, le formalisme mathématique ou physique, un cours structuré, des erreurs fréquentes et des exercices.
+
+## Sommaire
+
+1. **Collège** — [Grandeurs, unités et conversions](01_grandeurs_unites_et_conversions.md)
+2. **Collège** — [Puissances de 10 et notation scientifique](02_puissances_de_10_et_notation_scientifique.md)
+3. **Collège** — [Proportionnalité](03_proportionnalite.md)
+4. **Collège / Lycée** — [Fonctions et graphiques](04_fonctions_et_graphiques.md)
+5. **Lycée** — [Vecteurs](05_vecteurs.md)
+6. **Lycée** — [Trigonométrie](06_trigonometrie.md)
+7. **Lycée** — [Nombres complexes](07_nombres_complexes.md)
+8. **Lycée** — [Dérivées et intégrales](08_derivees_et_integrales.md)
+9. **Lycée** — [Probabilités](09_probabilites.md)
+10. **Lycée** — [Mécanique classique](10_mecanique_classique.md)
+11. **Lycée** — [Ondes](11_ondes.md)
+12. **Lycée / Terminale** — [Lumière et photons](12_lumiere_et_photons.md)
+13. **Terminale / Bac+1** — [Introduction aux idées quantiques](13_introduction_aux_idees_quantiques.md)
+14. **Bac+1** — [Analyse réelle](14_analyse_reelle.md)
+15. **Bac+1** — [Algèbre linéaire](15_algebre_lineaire.md)
+16. **Bac+1 / Bac+2** — [Équations différentielles](16_equations_differentielles.md)
+17. **Bac+2** — [Espaces vectoriels complexes](17_espaces_vectoriels_complexes.md)
+18. **Bac+2** — [Matrices et diagonalisation](18_matrices_et_diagonalisation.md)
+19. **Bac+2 / Bac+3** — [Séries et transformée de Fourier](19_series_et_transformee_de_fourier.md)
+20. **Bac+2 / Bac+3** — [Physique atomique expérimentale](20_physique_atomique_experimentale.md)
+21. **Bac+3** — [Postulats de la mécanique quantique](21_postulats_de_la_mecanique_quantique.md)
+22. **Bac+3** — [Fonction d’onde](22_fonction_donde.md)
+23. **Bac+3** — [Équation de Schrödinger](23_equation_de_schrodinger.md)
+24. **Bac+3** — [Puits, barrière et effet tunnel](24_puits_barriere_et_effet_tunnel.md)
+25. **Bac+3** — [Oscillateur harmonique quantique](25_oscillateur_harmonique_quantique.md)
+26. **Bac+3 / Master 1** — [Moment cinétique quantique](26_moment_cinetique_quantique.md)
+27. **Bac+3 / Master 1** — [Spin](27_spin.md)
+28. **Master 1** — [Particule dans un potentiel central](28_particule_dans_un_potentiel_central.md)
+29. **Master 1** — [Méthodes d’approximation](29_methodes_dapproximation.md)
+30. **Master 1** — [Particules identiques](30_particules_identiques.md)
+31. **Master 1 / Master 2** — [Intrication quantique](31_intrication_quantique.md)
+32. **Master 1 / Master 2** — [Matrice densité et systèmes ouverts](32_matrice_densite_et_systemes_ouverts.md)
+33. **Master 2** — [Théorie quantique de l’information](33_theorie_quantique_de_linformation.md)
+34. **Master 2** — [Mécanique quantique relativiste](34_mecanique_quantique_relativiste.md)
+35. **Master 2 / Recherche** — [Théorie quantique des champs](35_theorie_quantique_des_champs.md)
+36. **Recherche / approfondissement** — [Interprétations de la mécanique quantique](36_interpretations_de_la_mecanique_quantique.md)
